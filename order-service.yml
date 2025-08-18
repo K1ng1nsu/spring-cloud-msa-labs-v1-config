@@ -5,7 +5,7 @@ spring:
   application:
     name: order-service
   datasource:
-    url: jdbc:mysql://msa-mysql:3307/order_service_db
+    url: jdbc:mysql://mysql:3307/order_service_db
 
 # fault-tolerance about calling User Service
 resilience4j:
