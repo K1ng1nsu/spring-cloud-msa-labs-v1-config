@@ -5,4 +5,4 @@ spring:
   application:
     name: payment-service
   datasource:
-    url: jdbc:mysql://msa-mysql:3307/payment_service_db
+    url: jdbc:mysql://mysql:3307/payment_service_db
