@@ -11,7 +11,7 @@ spring:
       hibernate:
         format_sql: true
   rabbitmq:
-    host: localhost
+    host: msa-rabbitmq
     port: 5672
     username: admin
     password: admin123
@@ -36,12 +36,12 @@ management:
 
   zipkin:
     tracing:
-      endpoint: http://localhost:9411/api/v2/spans
+      endpoint: http://msa-zipkin:9411/api/v2/spans
 
 otel:
   exporter:
     zipkin:
-      endpoint: http://localhost:9411/api/v2/spans
+      endpoint: http://msa-zipkin:9411/api/v2/spans
   resource:
     attributes:
       service.name: ${spring.application.name}
